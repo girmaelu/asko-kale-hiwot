@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-church-primary: #134AB5;
+  --color-church-primary-dark: #0D3585;
+  --color-church-primary-light: #2A66D9;
+  --color-church-secondary: #F5B700;
+  --color-church-secondary-light: #FFD54F;
+  --color-church-light: #F4F7FC;
+  --color-church-dark: #0A1F44;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-ethiopic: 'Noto Sans Ethiopic', sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    font-family: var(--font-sans);
+    @apply bg-white text-slate-900 antialiased;
+  }
+  html[lang='am'] body {
+    font-family: var(--font-ethiopic);
+    line-height: 1.75;
+  }
+  html[lang='am'] h1,
+  html[lang='am'] h2,
+  html[lang='am'] h3 {
+    font-family: var(--font-ethiopic);
+  }
+
+  /* Visible focus ring for keyboard users */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-church-secondary;
+  }
+
+  a, button {
+    @apply inline-flex min-h-[44px] items-center;
+  }
+}
+
+@layer utilities {
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:bg-church-primary focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg;
+  }
+  .animate-fade-in-up {
+    animation: fadeInUp 0.7s ease-out both;
+  }
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .animate-fade-in-up { animation: none; }
+    html { scroll-behavior: auto; }
+  }
+}

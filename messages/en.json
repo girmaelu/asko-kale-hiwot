@@ -1,0 +1,155 @@
+{
+  "Nav": {
+    "home": "Home",
+    "about": "About",
+    "events": "Events",
+    "contact": "Contact"
+  },
+  "Home": {
+    "welcome": "Welcome to Asko Kale Hiwot Church",
+    "subtitle": "A community of faith, hope, and love in Addis Ababa.",
+    "learnMore": "Learn More",
+    "planVisit": "Plan Your Visit",
+    "badge": "A Place of Worship & Community",
+    "introLabel": "Welcome Home",
+    "introTitle": "Find Your Place in Our Community",
+    "introBody": "Whether you are new to the faith or have walked with Christ for years, there is a place for you here. Join us as we grow together in worship, fellowship, and service.",
+    "joinUsLabel": "Join Us",
+    "serviceTimes": "Service Times",
+    "sunday": "Sunday",
+    "sundayDesc": "Main worship service",
+    "wednesday": "Wednesday",
+    "wednesdayDesc": "Midweek prayer",
+    "friday": "Friday",
+    "fridayDesc": "Evening service",
+    "valuesLabel": "What We Believe",
+    "valuesTitle": "Rooted in Faith, Growing in Love",
+    "valueFaith": "Faith",
+    "valueFaithDesc": "We are grounded in the timeless truths of Scripture and the living presence of Christ.",
+    "valueCommunity": "Community",
+    "valueCommunityDesc": "We are a family that welcomes, supports, and cares for one another.",
+    "valueWord": "The Word",
+    "valueWordDesc": "We study and live by God's Word, seeking His guidance in all things.",
+    "ctaTitle": "We'd Love to Meet You",
+    "ctaBody": "Come as you are. Experience the warmth of our community this Sunday.",
+    "ctaButton": "Visit Us"
+  },
+  "About": {
+    "label": "Who We Are",
+    "title": "About Asko Kale Hiwot Church",
+    "subtitle": "Serving our community with faith, humility, and love.",
+    "storyTitle": "Our Story",
+    "story": "Asko Kale Hiwot Church has served the community for many years, rooted in faith and committed to sharing the love of Christ. What began as a small gathering of believers has grown into a vibrant church family dedicated to worship, discipleship, and service.",
+    "missionTitle": "Our Mission",
+    "mission": "To glorify God by making disciples of Jesus Christ, nurturing spiritual growth, and serving our community with compassion and integrity.",
+    "visionTitle": "Our Vision",
+    "vision": "To be a light in our community — a church where every person encounters God's love, discovers their purpose, and grows in faith.",
+    "beliefsTitle": "What We Believe",
+    "belief1Title": "The Triune God",
+    "belief1Desc": "We believe in one God — Father, Son, and Holy Spirit — eternal, almighty, and worthy of all worship.",
+    "belief2Title": "The Scriptures",
+    "belief2Desc": "We believe the Bible is the inspired, authoritative Word of God and our guide for faith and life.",
+    "belief3Title": "Salvation in Christ",
+    "belief3Desc": "We believe salvation is a gift of God's grace through faith in Jesus Christ, who died and rose again.",
+    "belief4Title": "The Church",
+    "belief4Desc": "We believe the Church is the body of Christ, called to worship, fellowship, and serve the world.",
+    "leadershipTitle": "Our Leadership",
+    "leadershipBody": "Our church is guided by dedicated pastors and elders who serve with humility and vision, shepherding our congregation with care.",
+    "statsMembers": "Members",
+    "statsYears": "Years of Service",
+    "statsMinistries": "Ministries",
+    "statsVolunteers": "Volunteers"
+  },
+  "Events": {
+    "label": "What's Happening",
+    "title": "Upcoming Events",
+    "subtitle": "Join us for worship, fellowship, and community outreach.",
+    "empty": "Upcoming events will be posted here soon.",
+    "learnMore": "Learn More",
+    "events": {
+      "1": {
+        "title": "Sunday Worship Service",
+        "date": "Every Sunday",
+        "time": "4:00 - 6:00",
+        "location": "Main Sanctuary",
+        "desc": "Join us for a spirit-filled worship service with praise, prayer, and the Word of God."
+      },
+      "2": {
+        "title": "Midweek Prayer Meeting",
+        "date": "Every Wednesday",
+        "time": "3:00 - 5:00",
+        "location": "Prayer Hall",
+        "desc": "A dedicated time for corporate prayer, intercession, and seeking God's presence together."
+      },
+      "3": {
+        "title": "Friday Evening Service",
+        "date": "Every Friday",
+        "time": "11:00 - 1:00",
+        "location": "Main Sanctuary",
+        "desc": "End your week with worship, teaching, and fellowship as we enter the Sabbath."
+      },
+      "4": {
+        "title": "Youth Fellowship",
+        "date": "Every Saturday",
+        "time": "2:00 - 4:00",
+        "location": "Youth Hall",
+        "desc": "A vibrant gathering for young people to grow in faith, build friendships, and serve together."
+      }
+    }
+  },
+  "Contact": {
+    "label": "Get in Touch",
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you. Reach out with any questions or prayer requests.",
+    "addressLabel": "Address",
+    "address": "Addis Ababa, Ethiopia",
+    "phoneLabel": "Phone",
+    "phone": "+251 00 000 0000",
+    "emailLabel": "Email",
+    "email": "info@askokalehiwotchurch.org.et",
+    "hoursLabel": "Office Hours",
+    "hours": "Monday - Friday: 9:00 AM - 5:00 PM",
+    "formTitle": "Send Us a Message",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "Your email",
+    "messagePlaceholder": "Your message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Thank you! Your message has been sent.",
+    "error": "Something went wrong. Please try again."
+  },
+  "Footer": {
+    "churchName": "Asko Kale Hiwot Church",
+    "tagline": "A place of worship, community, and hope.",
+    "quickLinks": "Quick Links",
+    "about": "About",
+    "events": "Events",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "address": "Addis Ababa, Ethiopia",
+    "phone": "+251 00 000 0000",
+    "serviceTimes": "Service Times",
+    "sunday": "Sunday",
+    "madeWith": "Built with love for our community",
+    "rights": "All rights reserved."
+  },
+  "Meta": {
+    "siteName": "Asko Kale Hiwot Church",
+    "title": "Asko Kale Hiwot Church — Faith, Community & Hope in Addis Ababa",
+    "description": "Join Asko Kale Hiwot Church for worship, fellowship, and service. A welcoming bilingual community in Addis Ababa."
+  },
+  "NotFound": {
+    "title": "Page Not Found",
+    "desc": "The page you are looking for doesn't exist or has been moved.",
+    "back": "Back to Home"
+  },
+  "Legal": {
+    "privacyTitle": "Privacy Policy",
+    "privacyIntro": "We respect your privacy and only collect information you voluntarily provide through our contact form.",
+    "privacyData": "Your name, email, and message are used solely to respond to your inquiry and are not shared with third parties.",
+    "privacyContact": "For privacy questions, contact info@askokalehiwotchurch.org.et.",
+    "termsTitle": "Terms of Use",
+    "termsBody": "By using this website, you agree to use it for lawful purposes and in a respectful manner."
+  }
+}
