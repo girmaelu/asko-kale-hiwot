@@ -74,7 +74,7 @@ export default async function LocaleLayout({
     '@context': 'https://schema.org',
     '@type': 'Church',
     name: 'Asko Kale Hiwot Church',
-    alternateName: 'አስቆ ቀለ ህይወት ቤተክርስቲያን',
+    alternateName: 'አስኮ ቃለ ህይወት ቤተክርስቲያን',
     url: siteUrl,
     address: {
       '@type': 'PostalAddress',
