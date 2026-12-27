@@ -3,6 +3,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 import {Clock, MapPin, Calendar, ArrowRight, Heart, BookOpen, Users} from 'lucide-react';
 
+const MAP_EMBED_URL =
+  'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3939.938787670032!2d38.6870192!3d9.0693414!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b885a16b90777%3A0x634a5e803263a7f!2sAsko%20Kale%20Hiwote%20Church!5e0!3m2!1sen!2set!4v1798405134634!5m2!1sen!2set';
+
 export default async function HomePage({params}: {params: Promise<{locale: string}>}) {
   const {locale} = await params;
   const t = await getTranslations('Home');
@@ -160,30 +163,44 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
         </div>
       </section>
 
-      {/* CTA BANNER */}
-      <section className="relative py-20 md:py-28 overflow-hidden">
-        <div className="absolute inset-0">
-          <Image
-            src="/images/cta.jpg"
-            alt=""
-            fill
-            sizes="100vw"
-            className="object-cover"
-          />
-          <div className="absolute inset-0 bg-church-primary/90" />
-        </div>
-        <div className="relative z-10 max-w-3xl mx-auto px-4 text-center">
-          <h2 className="font-display text-3xl md:text-5xl font-bold text-white">
-            {t('ctaTitle')}
-          </h2>
-          <p className="mt-4 text-lg text-slate-200">{t('ctaBody')}</p>
-          <Link
-            href={`/${locale}/contact`}
-            className="mt-8 inline-flex items-center gap-2 bg-church-secondary hover:bg-church-secondary-light text-church-dark font-semibold px-8 py-4 rounded-full transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5"
-          >
-            <MapPin aria-hidden="true" className="w-5 h-5" />
-            {t('ctaButton')}
-          </Link>
+      {/* VISIT US — GOOGLE MAP */}
+      <section className="py-20 md:py-28 bg-church-light">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="text-center mb-12">
+            <p className="text-church-primary font-semibold tracking-wider uppercase text-sm">
+              {t('ctaButton')}
+            </p>
+            <h2 className="mt-3 font-display text-3xl md:text-5xl font-bold text-church-primary">
+              {t('ctaTitle')}
+            </h2>
+            <p className="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">
+              {t('ctaBody')}
+            </p>
+          </div>
+
+          <div className="rounded-2xl overflow-hidden shadow-lg border border-slate-100 bg-white">
+            <iframe
+              src={MAP_EMBED_URL}
+              width="100%"
+              height="480"
+              style={{border: 0}}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Asko Kale Hiwote Church Location"
+              className="w-full"
+            />
+          </div>
+
+          <div className="mt-8 text-center">
+            <Link
+              href={`/${locale}/contact`}
+              className="inline-flex items-center gap-2 bg-church-primary hover:bg-church-primary-dark text-white font-semibold px-8 py-4 rounded-full transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5"
+            >
+              <MapPin aria-hidden="true" className="w-5 h-5" />
+              {t('ctaButton')}
+            </Link>
+          </div>
         </div>
       </section>
     </>

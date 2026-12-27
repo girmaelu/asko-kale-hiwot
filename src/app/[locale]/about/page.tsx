@@ -1,4 +1,5 @@
 import {getTranslations} from 'next-intl/server';
+import Link from 'next/link';
 import {BookOpen, Heart, Users, Cross, Shield, Star} from 'lucide-react';
 
 export default async function AboutPage({params}: {params: Promise<{locale: string}>}) {
@@ -13,10 +14,10 @@ export default async function AboutPage({params}: {params: Promise<{locale: stri
   ];
 
   const stats = [
-    {value: '500+', label: t('statsMembers')},
-    {value: '25+', label: t('statsYears')},
-    {value: '8', label: t('statsMinistries')},
-    {value: '120+', label: t('statsVolunteers')},
+    {value: '1000+', label: t('statsMembers')},
+    {value: '30+', label: t('statsYears')},
+    {value: '6', label: t('statsMinistries')},
+    {value: '+', label: t('statsVolunteers')},
   ];
 
   return (
@@ -48,6 +49,14 @@ export default async function AboutPage({params}: {params: Promise<{locale: stri
           <p className="mt-6 text-lg text-slate-600 leading-relaxed text-center">
             {t('story')}
           </p>
+          <div className="mt-6 text-center">
+            <Link
+              href={`/${locale}/events`}
+              className="text-church-primary font-semibold underline underline-offset-2 hover:text-church-primary-dark"
+            >
+              {locale === 'am' ? 'የአስኮ ቃለ ህይወት ቤተክርስቲያንን ታሪክ ያንብቡ' : 'Read Asko Kale Hiwot Church History'}
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -88,7 +97,7 @@ export default async function AboutPage({params}: {params: Promise<{locale: stri
               return (
                 <div key={i} className="flex gap-5 p-6 rounded-2xl hover:bg-church-light transition-colors">
                   <div className="w-12 h-12 shrink-0 rounded-xl bg-church-primary/10 text-church-primary flex items-center justify-center">
-                    <Icon className="w-6 h-6" />
+                    <Icon aria-hidden="true" className="w-6 h-6" />
                   </div>
                   <div>
                     <h3 className="font-display text-xl font-bold text-church-primary">

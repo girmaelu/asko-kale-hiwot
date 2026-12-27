@@ -8,28 +8,28 @@ export default async function SermonsPage({params}: {params: Promise<{locale: st
   const sermons = [
     {
       title: locale === 'am' ? 'በእምነት መራመድ' : 'Walking in Faith',
-      speaker: locale === 'am' ? 'ጳጳስ ዮሐንስ' : 'Pastor Yohannes',
+      speaker: locale === 'am' ? '' : '',
       date: locale === 'am' ? 'ታህሳስ 20, 2026' : 'Dec 20, 2026',
       duration: '42 min',
       series: locale === 'am' ? 'ተከታታይ ትምህርት' : 'Faith Series',
     },
     {
       title: locale === 'am' ? 'የጸጋ ሕይወት' : 'The Life of Grace',
-      speaker: locale === 'am' ? 'ጳጳስ ዳንኤል' : 'Pastor Daniel',
+      speaker: locale === 'am' ? '' : '',
       date: locale === 'am' ? 'ታህሳስ 13, 2026' : 'Dec 13, 2026',
       duration: '38 min',
       series: locale === 'am' ? 'ተከታታይ ትምህርት' : 'Grace Series',
     },
     {
       title: locale === 'am' ? 'ቤተሰብ በክርስቶስ' : 'Family in Christ',
-      speaker: locale === 'am' ? 'ጳጳስ ሳሙኤል' : 'Pastor Samuel',
+      speaker: locale === 'am' ? '' : '',
       date: locale === 'am' ? 'ታህሳስ 6, 2026' : 'Dec 6, 2026',
       duration: '45 min',
       series: locale === 'am' ? 'ቤተሰብ' : 'Family Series',
     },
     {
       title: locale === 'am' ? 'ጸሎት እና ኃይል' : 'Prayer and Power',
-      speaker: locale === 'am' ? 'ጳጳስ ዮሐንስ' : 'Pastor Yohannes',
+      speaker: locale === 'am' ? '' : '',
       date: locale === 'am' ? 'ህዳር 29, 2026' : 'Nov 29, 2026',
       duration: '50 min',
       series: locale === 'am' ? 'ጸሎት' : 'Prayer Series',
