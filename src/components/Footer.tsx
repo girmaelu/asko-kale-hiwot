@@ -1,6 +1,7 @@
 import {useTranslations, useLocale} from 'next-intl';
 import Link from 'next/link';
 import {Church, MapPin, Phone, Clock} from 'lucide-react';
+import Image from 'next/image';
 
 function FacebookIcon({className}: {className?: string}) {
   return (
@@ -59,14 +60,20 @@ const links = [
     <footer className="bg-church-dark text-slate-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 grid gap-10 md:grid-cols-4">
         <div className="md:col-span-1">
-          <Link href={`/${locale}`} className="flex items-center gap-2.5">
-            <div className="p-2 rounded-lg bg-church-secondary text-church-dark">
-              <Church aria-hidden="true" className="w-6 h-6" />
-            </div>
-            <span className="font-display font-bold text-lg text-white">
-              Asko Kale Hiwot
-            </span>
-          </Link>
+          <Link href={`/${locale}`} className="flex items-center gap-3">
+  <div className="w-10 h-10 rounded-lg bg-white p-1.5 flex items-center justify-center shrink-0">
+    <Image
+      src="/images/logo.png"
+      alt="Asko Kale Hiwot Church Logo"
+      width={36}
+      height={36}
+      className="object-contain w-full h-full"
+    />
+  </div>
+  <span className="font-display font-bold text-lg text-white">
+    Asko Kale Hiwot Church
+  </span>
+</Link>
           <p className="mt-4 text-sm leading-relaxed text-slate-400">
             {t('tagline')}
           </p>

@@ -1,6 +1,7 @@
 'use client';
 import {useTranslations, useLocale} from 'next-intl';
 import Link from 'next/link';
+import Image from 'next/image';
 import {usePathname} from 'next/navigation';
 import {useState, useEffect} from 'react';
 import {Menu, X, Languages, Church, Heart} from 'lucide-react';
@@ -56,10 +57,28 @@ export default function Header() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between">
         <Link
-          href={`/${locale}`}
-          className="flex items-center gap-2.5 group"
-          aria-label="Asko Kale Hiwot Church — Home"
-        >
+  href={`/${locale}`}
+  className="flex items-center gap-3 group"
+  aria-label="Asko Kale Hiwot Church — Home"
+>
+  <div className="w-10 h-10 rounded-lg bg-white p-1.5 shadow-sm flex items-center justify-center shrink-0">
+    <Image
+      src="/images/logo.png"
+      alt="Asko Kale Hiwot Church Logo"
+      width={36}
+      height={36}
+      className="object-contain w-full h-full"
+      priority
+    />
+  </div>
+  <span
+    className={`font-display font-bold text-lg transition-colors ${
+      scrolled ? 'text-church-primary' : 'text-white'
+    }`}
+  >
+    Asko Kale Hiwot Church
+  </span>
+</Link>
           <div
             className={`p-2 rounded-lg transition-colors ${
               scrolled ? 'bg-church-primary text-white' : 'bg-white/10 text-white backdrop-blur-sm'
