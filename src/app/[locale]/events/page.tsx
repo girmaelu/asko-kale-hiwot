@@ -6,17 +6,16 @@ export default async function EventsPage({params}: {params: Promise<{locale: str
   const t = await getTranslations('Events');
   const tHome = await getTranslations('Home');
 
-  const events = [1, 2, 3, 4].map(n => ({
-    title: t(`events.${n}.title` as any),
-    date: t(`events.${n}.date` as any),
-    time: t(`events.${n}.time` as any),
-    location: t(`events.${n}.location` as any),
-    desc: t(`events.${n}.desc` as any),
+  const events = [1, 2, 3, 4].map((n) => ({
+    title: t(`events.${n}.title` as never),
+    date: t(`events.${n}.date` as never),
+    time: t(`events.${n}.time` as never),
+    location: t(`events.${n}.location` as never),
+    desc: t(`events.${n}.desc` as never),
   }));
 
   return (
     <>
-      {/* Page Header */}
       <section className="relative pt-32 pb-20 bg-gradient-to-br from-church-primary via-church-primary-light to-church-dark overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-0 right-0 w-96 h-96 bg-church-secondary rounded-full blur-3xl" />
@@ -34,7 +33,6 @@ export default async function EventsPage({params}: {params: Promise<{locale: str
         </div>
       </section>
 
-      {/* Events Grid */}
       <section className="py-20 bg-church-light">
         <div className="max-w-6xl mx-auto px-4">
           <div className="grid gap-8 md:grid-cols-2">
@@ -73,7 +71,6 @@ export default async function EventsPage({params}: {params: Promise<{locale: str
         </div>
       </section>
 
-      {/* CTA */}
       <section className="py-20 bg-white">
         <div className="max-w-3xl mx-auto px-4 text-center">
           <h2 className="font-display text-3xl md:text-4xl font-bold text-church-primary">
