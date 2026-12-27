@@ -47,10 +47,6 @@ export default function Footer() {
   ];
 
   const links = [
-    {href: '/about', label: t('about')},
-    {href: '/events', label: t('events')},
-    {href: '/sermons', label: t('sermons')},
-    {href: '/gallery', label: t('gallery')},
     {href: '/contact', label: t('contact')},
     {href: '/donate', label: t('donate')},
     {href: '/privacy', label: t('privacy')},
