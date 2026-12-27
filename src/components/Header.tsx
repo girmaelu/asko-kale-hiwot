@@ -4,7 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import {usePathname} from 'next/navigation';
 import {useState, useEffect} from 'react';
-import {Menu, X, Languages, Church, Heart} from 'lucide-react';
+import {Menu, X, Languages, Heart} from 'lucide-react';
 
 export default function Header() {
   const t = useTranslations('Nav');
@@ -56,45 +56,32 @@ export default function Header() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between">
+        {/* Logo */}
         <Link
-  href={`/${locale}`}
-  className="flex items-center gap-3 group"
-  aria-label="Asko Kale Hiwot Church — Home"
->
-  <div className="w-10 h-10 rounded-lg bg-white p-1.5 shadow-sm flex items-center justify-center shrink-0">
-    <Image
-      src="/images/logo.png"
-      alt="Asko Kale Hiwot Church Logo"
-      width={36}
-      height={36}
-      className="object-contain w-full h-full"
-      priority
-    />
-  </div>
-  <span
-    className={`font-display font-bold text-lg transition-colors ${
-      scrolled ? 'text-church-primary' : 'text-white'
-    }`}
-  >
-    Asko Kale Hiwot Church
-  </span>
-</Link>
-          <div
-            className={`p-2 rounded-lg transition-colors ${
-              scrolled ? 'bg-church-primary text-white' : 'bg-white/10 text-white backdrop-blur-sm'
-            }`}
-          >
-            <Church aria-hidden="true" className="w-6 h-6" />
+          href={`/${locale}`}
+          className="flex items-center gap-3 group"
+          aria-label="Asko Kale Hiwot Church — Home"
+        >
+          <div className="w-10 h-10 rounded-lg bg-white p-1.5 shadow-sm flex items-center justify-center shrink-0">
+            <Image
+              src="/images/logo.png"
+              alt="Asko Kale Hiwot Church Logo"
+              width={36}
+              height={36}
+              className="object-contain w-full h-full"
+              priority
+            />
           </div>
           <span
             className={`font-display font-bold text-lg transition-colors ${
               scrolled ? 'text-church-primary' : 'text-white'
             }`}
           >
-            Asko Kale Hiwot
+            Asko Kale Hiwot Church
           </span>
         </Link>
 
+        {/* Desktop nav */}
         <nav className="hidden md:flex items-center gap-6" aria-label="Main navigation">
           {nav.map((item) => (
             <Link
@@ -115,8 +102,8 @@ export default function Header() {
           ))}
         </nav>
 
+        {/* Right actions */}
         <div className="flex items-center gap-3">
-          {/* Donate button */}
           <Link
             href={`/${locale}/donate`}
             aria-label={t('donate')}
@@ -158,6 +145,7 @@ export default function Header() {
         </div>
       </div>
 
+      {/* Mobile nav */}
       <div
         id="mobile-nav"
         className={`md:hidden overflow-hidden transition-all duration-300 ${open ? 'max-h-[28rem]' : 'max-h-0'}`}

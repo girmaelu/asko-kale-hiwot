@@ -1,7 +1,7 @@
 import {useTranslations, useLocale} from 'next-intl';
 import Link from 'next/link';
-import {Church, MapPin, Phone, Clock} from 'lucide-react';
 import Image from 'next/image';
+import {MapPin, Phone, Clock} from 'lucide-react';
 
 function FacebookIcon({className}: {className?: string}) {
   return (
@@ -46,34 +46,36 @@ export default function Footer() {
     {href: 'https://t.me/yourchannel', icon: TelegramIcon, label: 'Telegram'},
   ];
 
-const links = [
-  {href: '/about', label: t('about')},
-  {href: '/events', label: t('events')},
-  {href: '/sermons', label: t('sermons')},
-  {href: '/gallery', label: t('gallery')},
-  {href: '/contact', label: t('contact')},
-  {href: '/donate', label: t('donate')},
-  {href: '/privacy', label: t('privacy')},
-  {href: '/terms', label: t('terms')},
-];
+  const links = [
+    {href: '/about', label: t('about')},
+    {href: '/events', label: t('events')},
+    {href: '/sermons', label: t('sermons')},
+    {href: '/gallery', label: t('gallery')},
+    {href: '/contact', label: t('contact')},
+    {href: '/donate', label: t('donate')},
+    {href: '/privacy', label: t('privacy')},
+    {href: '/terms', label: t('terms')},
+  ];
+
   return (
     <footer className="bg-church-dark text-slate-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 grid gap-10 md:grid-cols-4">
         <div className="md:col-span-1">
           <Link href={`/${locale}`} className="flex items-center gap-3">
-  <div className="w-10 h-10 rounded-lg bg-white p-1.5 flex items-center justify-center shrink-0">
-    <Image
-      src="/images/logo.png"
-      alt="Asko Kale Hiwot Church Logo"
-      width={36}
-      height={36}
-      className="object-contain w-full h-full"
-    />
-  </div>
-  <span className="font-display font-bold text-lg text-white">
-    Asko Kale Hiwot Church
-  </span>
-</Link>
+            <div className="w-10 h-10 rounded-lg bg-white p-1.5 flex items-center justify-center shrink-0">
+              <Image
+                src="/images/logo.png"
+                alt="Asko Kale Hiwot Church Logo"
+                width={36}
+                height={36}
+                className="object-contain w-full h-full"
+              />
+            </div>
+            <span className="font-display font-bold text-lg text-white">
+              Asko Kale Hiwot Church
+            </span>
+          </Link>
+
           <p className="mt-4 text-sm leading-relaxed text-slate-400">
             {t('tagline')}
           </p>
