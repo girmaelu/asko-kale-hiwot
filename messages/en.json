@@ -3,7 +3,10 @@
     "home": "Home",
     "about": "About",
     "events": "Events",
-    "contact": "Contact"
+    "contact": "Contact",
+"donate": "Donate",
+"sermons": "Sermons",
+"gallery": "Gallery"
   },
   "Home": {
     "welcome": "Welcome to Asko Kale Hiwot Church",
@@ -151,5 +154,43 @@
     "privacyContact": "For privacy questions, contact info@askokalehiwotchurch.org.et.",
     "termsTitle": "Terms of Use",
     "termsBody": "By using this website, you agree to use it for lawful purposes and in a respectful manner."
-  }
+  },
+"Sermons": {
+  "label": "Worship & Teaching",
+  "title": "Sermons & Worship",
+  "subtitle": "Listen to recent messages, worship services, and teachings from our church.",
+  "empty": "Sermons will be posted here soon.",
+  "watch": "Watch",
+  "listen": "Listen",
+  "recentTitle": "Recent Sermons",
+  "featuredTitle": "Featured Worship Service",
+  "allSeries": "All Series"
+},
+"Gallery": {
+  "label": "Moments of Faith",
+  "title": "Gallery",
+  "subtitle": "Photos from worship services, community events, and church life.",
+  "filterAll": "All",
+  "filterWorship": "Worship",
+  "filterEvents": "Events",
+  "filterCommunity": "Community",
+  "empty": "Gallery photos will be added soon.",
+  "viewFull": "View full size"
+},
+"Donation": {
+  "button": "Donate",
+  "title": "Support Our Ministry",
+  "subtitle": "Your generosity helps us serve our community and spread the Gospel.",
+  "body": "Every gift — small or large — makes a difference. Thank you for your support.",
+  "methodsTitle": "Ways to Give",
+  "telebirr": "Telebirr",
+  "telebirrNumber": "+251 00 000 0000",
+  "bank": "Bank Transfer",
+  "bankName": "Commercial Bank of Ethiopia",
+  "bankAccount": "1000000000000",
+  "bankHolder": "Asko Kale Hiwot Church",
+  "inPerson": "In Person",
+  "inPersonDesc": "Give during any worship service or at the church office.",
+  "thanks": "Thank you for your generous support."
+}
 }
