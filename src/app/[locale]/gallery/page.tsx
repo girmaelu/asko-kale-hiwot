@@ -14,8 +14,11 @@ export default function GalleryPage() {
     {src: '/images/gallery/worship-2.jpg', category: 'worship', alt: 'Praise and prayer'},
     {src: '/images/gallery/event-1.jpg', category: 'events', alt: 'Church event'},
     {src: '/images/gallery/event-2.jpg', category: 'events', alt: 'Community gathering'},
+	{src: '/images/gallery/event-3.jpg', category: 'events', alt: '25th Year'},
     {src: '/images/gallery/community-1.jpg', category: 'community', alt: 'Community outreach'},
     {src: '/images/gallery/community-2.jpg', category: 'community', alt: 'Youth fellowship'},
+	{src: '/images/gallery/community-3.jpg', category: 'community', alt: 'Children fellowship'},
+	{src: '/images/gallery/community-4.jpg', category: 'community', alt: 'Youth fellowship'},
   ];
 
   const filters = [
