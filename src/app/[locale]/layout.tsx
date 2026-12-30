@@ -5,6 +5,10 @@ import {notFound} from 'next/navigation';
 import type {Metadata} from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import FloatingDonate from '@/components/FloatingDonate';
+import DailyVerse from '@/components/DailyVerse';
+import FloatingContact from '@/components/FloatingContact';
+import ForceDefaultLocale from '@/components/ForceDefaultLocale';
 import '../globals.css';
 import {Analytics} from '@vercel/analytics/next';
 
@@ -34,7 +38,7 @@ export async function generateMetadata({
       languages: {
         en: '/en',
         am: '/am',
-        'x-default': '/en',
+        'x-default': '/am',
       },
     },
     openGraph: {
@@ -81,14 +85,15 @@ export default async function LocaleLayout({
       addressLocality: 'Addis Ababa',
       addressCountry: 'ET',
     },
-    telephone: '+251-00-000-0000',
-    email: 'info@askokalehiwotchurch.org.et',
+    telephone: '+251112700173',
+    email: 'askokalehiwotechurch@gmail.com',
   };
 
   return (
     <html lang={locale}>
       <body className="min-h-screen flex flex-col">
         <Analytics />
+        <ForceDefaultLocale />
         <a href="#main-content" className="skip-link">
           {locale === 'am' ? 'ወደ ዋና ይዘት ዝለል' : 'Skip to main content'}
         </a>
@@ -96,6 +101,9 @@ export default async function LocaleLayout({
           <Header />
           <main id="main-content" className="flex-1">{children}</main>
           <Footer />
+          <FloatingDonate />
+          <FloatingContact />
+          <DailyVerse variant='float' />
         </NextIntlClientProvider>
         <script
           type="application/ld+json"

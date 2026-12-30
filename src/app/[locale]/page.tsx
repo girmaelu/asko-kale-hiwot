@@ -2,6 +2,7 @@ import {getTranslations} from 'next-intl/server';
 import Link from 'next/link';
 import Image from 'next/image';
 import {Clock, MapPin, Calendar, ArrowRight, Heart, BookOpen, Users} from 'lucide-react';
+import DailyVerse from '@/components/DailyVerse';
 
 const MAP_EMBED_URL =
   'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3939.938787670032!2d38.6870192!3d9.0693414!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b885a16b90777%3A0x634a5e803263a7f!2sAsko%20Kale%20Hiwote%20Church!5e0!3m2!1sen!2set!4v1798405134634!5m2!1sen!2set';
@@ -79,6 +80,8 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
           </div>
         </div>
       </section>
+
+      <DailyVerse />
 
       {/* WELCOME / INTRO */}
       <section className="py-20 md:py-28 bg-white">

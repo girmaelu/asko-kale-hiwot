@@ -11,23 +11,25 @@ export default function Header() {
   const locale = useLocale();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
+  const isHome = pathname === '/' || pathname === '/en' || pathname === '/am' || pathname === '';
+  const [scrolled, setScrolled] = useState(!isHome);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 20);
+    const onScroll = () => setScrolled(window.scrollY > 20 || !isHome);
     window.addEventListener('scroll', onScroll);
     return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+  }, [isHome]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, []);
+  }, [isHome]);
 
   const nav = [
     {href: '', label: t('home')},
     {href: '/about', label: t('about')},
+    {href: '/visit', label: t('visit')},
     {href: '/events', label: t('events')},
     {href: '/sermons', label: t('sermons')},
     {href: '/gallery', label: t('gallery')},

@@ -6,7 +6,8 @@
                 "contact":  "Contact",
                 "donate":  "Donate",
                 "sermons":  "Sermons",
-                "gallery":  "Gallery"
+                "gallery":  "Gallery",
+                "visit":  "Visit"
             },
     "Home":  {
                  "welcome":  "Welcome to Asko Kale Hiwot Church",
@@ -47,7 +48,8 @@
                  "valueWordDesc":  "We study and live by God\u0027s Word, seeking His guidance in all things.",
                  "ctaTitle":  "We\u0027d Love to Meet You",
                  "ctaBody":  "Come as you are. Experience the warmth of our community this Sunday.",
-                 "ctaButton":  "Visit Us"
+                 "ctaButton":  "Visit Us",
+                 "dailyVerseLabel":  "Verse of the Day"
              },
     "About":  {
                   "label":  "Who We Are",
@@ -192,7 +194,18 @@
                     "filterEvents":  "Events",
                     "filterCommunity":  "Community",
                     "empty":  "Gallery photos will be added soon.",
-                    "viewFull":  "View full size"
+                    "viewFull":  "View full size",
+                    "filterYouth":  "Youth",
+                    "close":  "Close",
+                    "prev":  "Previous",
+                    "next":  "Next",
+                    "of":  "of",
+                    "share":  "Share",
+                    "landingLabel":  "Asko Kale Hiwot Church Gallery",
+                    "landingTitle":  "Life at our church",
+                    "landingBody":  "Photos from worship, fellowship, and service.",
+                    "landingHint":  "Click any photo to view",
+                    "photoCount":  "photos"
                 },
     "Donation":  {
                      "inPersonDesc":  "Give during any worship service or at the church office.",
@@ -246,5 +259,30 @@
                      "heroSubtitlePrefix":  "Commercial Bank",
                      "heroSubtitleMiddle":  "or",
                      "heroSubtitleSuffix":  "Birhan Bank"
-                 }
+                 },
+    "Visit":  {
+                  "faq1Q":  "What should I wear?",
+                  "step2Title":  "Arrive On Time",
+                  "faq3Q":  "Is there a cost?",
+                  "ctaTitle":  "Ready to Visit?",
+                  "faq3A":  "No. Everything is free.",
+                  "step4Title":  "Become Family",
+                  "faq2Q":  "Do you have children\u0027s ministry?",
+                  "step2Desc":  "Our main service is Sunday 4:00 – 6:30 LT. Arrive 15 minutes early.",
+                  "faq1A":  "Come as you are. Smart casual or comfortable clothing is fine.",
+                  "faq2A":  "Yes. Children\u0027s service is Saturday 3:00 – 4:00 LT.",
+                  "label":  "Plan Your Visit",
+                  "step3Title":  "Meet Someone",
+                  "title":  "Plan Your First Visit",
+                  "subtitle":  "We\u0027re glad you\u0027re considering visiting. Here\u0027s what to expect on your first Sunday.",
+                  "stepsTitle":  "How to Visit",
+                  "ctaBody":  "Plan your day and come meet us.",
+                  "step3Desc":  "Our welcome team will greet you and help you find your seat.",
+                  "directions":  "Get Directions",
+                  "contactUs":  "Contact Us",
+                  "step1Desc":  "View our location on the map and find easy directions.",
+                  "step1Title":  "Get Here",
+                  "step4Desc":  "Join us in worship, fellowship, and service.",
+                  "faqTitle":  "Frequently Asked Questions"
+              }
 }

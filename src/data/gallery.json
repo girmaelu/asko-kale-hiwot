@@ -1,0 +1,452 @@
+[
+  {
+    "id": "001",
+    "src": "/images/gallery/photo_2026-12-30_11-30-29.jpg",
+    "alt": "photo_2026-12-30_11-30-29",
+    "caption": ""
+  },
+  {
+    "id": "002",
+    "src": "/images/gallery/photo_2026-12-30_11-39-45.jpg",
+    "alt": "photo_2026-12-30_11-39-45",
+    "caption": ""
+  },
+  {
+    "id": "003",
+    "src": "/images/gallery/photo_2026-12-30_11-31-00.jpg",
+    "alt": "photo_2026-12-30_11-31-00",
+    "caption": ""
+  },
+  {
+    "id": "004",
+    "src": "/images/gallery/photo_2026-12-30_11-36-51.jpg",
+    "alt": "photo_2026-12-30_11-36-51",
+    "caption": ""
+  },
+  {
+    "id": "005",
+    "src": "/images/gallery/photo_2026-12-27_08-59-37.jpg",
+    "alt": "photo_2026-12-27_08-59-37",
+    "caption": ""
+  },
+  {
+    "id": "006",
+    "src": "/images/gallery/photo_2026-12-30_11-35-36.jpg",
+    "alt": "photo_2026-12-30_11-35-36",
+    "caption": ""
+  },
+  {
+    "id": "007",
+    "src": "/images/gallery/photo_2026-12-30_11-27-32.jpg",
+    "alt": "photo_2026-12-30_11-27-32",
+    "caption": ""
+  },
+  {
+    "id": "008",
+    "src": "/images/gallery/photo_2026-12-30_11-27-41.jpg",
+    "alt": "photo_2026-12-30_11-27-41",
+    "caption": ""
+  },
+  {
+    "id": "009",
+    "src": "/images/gallery/photo_2026-12-30_11-39-40.jpg",
+    "alt": "photo_2026-12-30_11-39-40",
+    "caption": ""
+  },
+  {
+    "id": "010",
+    "src": "/images/gallery/photo_2026-12-30_11-25-53.jpg",
+    "alt": "photo_2026-12-30_11-25-53",
+    "caption": ""
+  },
+  {
+    "id": "011",
+    "src": "/images/gallery/photo_2026-12-30_11-28-34.jpg",
+    "alt": "photo_2026-12-30_11-28-34",
+    "caption": ""
+  },
+  {
+    "id": "012",
+    "src": "/images/gallery/photo_2026-12-30_11-32-37.jpg",
+    "alt": "photo_2026-12-30_11-32-37",
+    "caption": ""
+  },
+  {
+    "id": "013",
+    "src": "/images/gallery/photo_2026-12-30_11-36-09.jpg",
+    "alt": "photo_2026-12-30_11-36-09",
+    "caption": ""
+  },
+  {
+    "id": "014",
+    "src": "/images/gallery/photo_2026-12-30_11-36-58.jpg",
+    "alt": "photo_2026-12-30_11-36-58",
+    "caption": ""
+  },
+  {
+    "id": "015",
+    "src": "/images/gallery/photo_2026-12-30_11-26-28.jpg",
+    "alt": "photo_2026-12-30_11-26-28",
+    "caption": ""
+  },
+  {
+    "id": "016",
+    "src": "/images/gallery/photo_2026-12-30_11-38-24.jpg",
+    "alt": "photo_2026-12-30_11-38-24",
+    "caption": ""
+  },
+  {
+    "id": "017",
+    "src": "/images/gallery/photo_2026-12-30_11-22-49.jpg",
+    "alt": "photo_2026-12-30_11-22-49",
+    "caption": ""
+  },
+  {
+    "id": "018",
+    "src": "/images/gallery/photo_2026-12-30_11-26-04.jpg",
+    "alt": "photo_2026-12-30_11-26-04",
+    "caption": ""
+  },
+  {
+    "id": "019",
+    "src": "/images/gallery/photo_2026-12-30_11-38-38.jpg",
+    "alt": "photo_2026-12-30_11-38-38",
+    "caption": ""
+  },
+  {
+    "id": "020",
+    "src": "/images/gallery/photo_2026-12-30_11-27-10.jpg",
+    "alt": "photo_2026-12-30_11-27-10",
+    "caption": ""
+  },
+  {
+    "id": "021",
+    "src": "/images/gallery/photo_2026-12-30_11-39-33.jpg",
+    "alt": "photo_2026-12-30_11-39-33",
+    "caption": ""
+  },
+  {
+    "id": "022",
+    "src": "/images/gallery/photo_2026-12-30_11-33-52.jpg",
+    "alt": "photo_2026-12-30_11-33-52",
+    "caption": ""
+  },
+  {
+    "id": "023",
+    "src": "/images/gallery/photo_2026-12-30_11-37-44.jpg",
+    "alt": "photo_2026-12-30_11-37-44",
+    "caption": ""
+  },
+  {
+    "id": "024",
+    "src": "/images/gallery/photo_2026-12-30_11-26-09.jpg",
+    "alt": "photo_2026-12-30_11-26-09",
+    "caption": ""
+  },
+  {
+    "id": "025",
+    "src": "/images/gallery/photo_2026-12-30_11-26-54.jpg",
+    "alt": "photo_2026-12-30_11-26-54",
+    "caption": ""
+  },
+  {
+    "id": "026",
+    "src": "/images/gallery/photo_2026-12-27_09-03-03.jpg",
+    "alt": "photo_2026-12-27_09-03-03",
+    "caption": ""
+  },
+  {
+    "id": "027",
+    "src": "/images/gallery/photo_2026-12-30_11-41-05.jpg",
+    "alt": "photo_2026-12-30_11-41-05",
+    "caption": ""
+  },
+  {
+    "id": "028",
+    "src": "/images/gallery/photo_2026-12-30_11-28-27.jpg",
+    "alt": "photo_2026-12-30_11-28-27",
+    "caption": ""
+  },
+  {
+    "id": "029",
+    "src": "/images/gallery/photo_2026-12-30_11-31-41.jpg",
+    "alt": "photo_2026-12-30_11-31-41",
+    "caption": ""
+  },
+  {
+    "id": "030",
+    "src": "/images/gallery/photo_2026-12-30_11-37-31.jpg",
+    "alt": "photo_2026-12-30_11-37-31",
+    "caption": ""
+  },
+  {
+    "id": "031",
+    "src": "/images/gallery/photo_2026-12-30_11-24-50.jpg",
+    "alt": "photo_2026-12-30_11-24-50",
+    "caption": ""
+  },
+  {
+    "id": "032",
+    "src": "/images/gallery/event-1.jpg",
+    "alt": "event-1",
+    "caption": ""
+  },
+  {
+    "id": "033",
+    "src": "/images/gallery/photo_2026-12-30_11-35-58.jpg",
+    "alt": "photo_2026-12-30_11-35-58",
+    "caption": ""
+  },
+  {
+    "id": "034",
+    "src": "/images/gallery/photo_2026-12-30_11-32-15.jpg",
+    "alt": "photo_2026-12-30_11-32-15",
+    "caption": ""
+  },
+  {
+    "id": "035",
+    "src": "/images/gallery/photo_2026-12-30_11-27-21.jpg",
+    "alt": "photo_2026-12-30_11-27-21",
+    "caption": ""
+  },
+  {
+    "id": "036",
+    "src": "/images/gallery/photo_2026-12-30_11-29-13.jpg",
+    "alt": "photo_2026-12-30_11-29-13",
+    "caption": ""
+  },
+  {
+    "id": "037",
+    "src": "/images/gallery/photo_2026-12-30_11-32-59.jpg",
+    "alt": "photo_2026-12-30_11-32-59",
+    "caption": ""
+  },
+  {
+    "id": "038",
+    "src": "/images/gallery/photo_2026-12-30_11-27-55.jpg",
+    "alt": "photo_2026-12-30_11-27-55",
+    "caption": ""
+  },
+  {
+    "id": "039",
+    "src": "/images/gallery/photo_2026-12-27_09-03-24.jpg",
+    "alt": "photo_2026-12-27_09-03-24",
+    "caption": ""
+  },
+  {
+    "id": "040",
+    "src": "/images/gallery/worship-1.jpg",
+    "alt": "worship-1",
+    "caption": ""
+  },
+  {
+    "id": "041",
+    "src": "/images/gallery/worship-2.jpg",
+    "alt": "worship-2",
+    "caption": ""
+  },
+  {
+    "id": "042",
+    "src": "/images/gallery/photo_2026-12-30_11-31-55.jpg",
+    "alt": "photo_2026-12-30_11-31-55",
+    "caption": ""
+  },
+  {
+    "id": "043",
+    "src": "/images/gallery/community-1.jpg",
+    "alt": "community-1",
+    "caption": ""
+  },
+  {
+    "id": "044",
+    "src": "/images/gallery/photo_2026-12-30_11-26-39.jpg",
+    "alt": "photo_2026-12-30_11-26-39",
+    "caption": ""
+  },
+  {
+    "id": "045",
+    "src": "/images/gallery/community-4.jpg",
+    "alt": "community-4",
+    "caption": ""
+  },
+  {
+    "id": "046",
+    "src": "/images/gallery/photo_2026-12-27_09-03-10.jpg",
+    "alt": "photo_2026-12-27_09-03-10",
+    "caption": ""
+  },
+  {
+    "id": "047",
+    "src": "/images/gallery/photo_2026-12-30_11-41-25.jpg",
+    "alt": "photo_2026-12-30_11-41-25",
+    "caption": ""
+  },
+  {
+    "id": "048",
+    "src": "/images/gallery/photo_2026-12-30_11-40-11.jpg",
+    "alt": "photo_2026-12-30_11-40-11",
+    "caption": ""
+  },
+  {
+    "id": "049",
+    "src": "/images/gallery/photo_2026-12-30_11-33-38.jpg",
+    "alt": "photo_2026-12-30_11-33-38",
+    "caption": ""
+  },
+  {
+    "id": "050",
+    "src": "/images/gallery/photo_2026-12-30_11-32-49.jpg",
+    "alt": "photo_2026-12-30_11-32-49",
+    "caption": ""
+  },
+  {
+    "id": "051",
+    "src": "/images/gallery/community-2.jpg",
+    "alt": "community-2",
+    "caption": ""
+  },
+  {
+    "id": "052",
+    "src": "/images/gallery/community-3.jpg",
+    "alt": "community-3",
+    "caption": ""
+  },
+  {
+    "id": "053",
+    "src": "/images/gallery/photo_2026-12-30_11-40-59.jpg",
+    "alt": "photo_2026-12-30_11-40-59",
+    "caption": ""
+  },
+  {
+    "id": "054",
+    "src": "/images/gallery/photo_2026-12-30_11-37-21.jpg",
+    "alt": "photo_2026-12-30_11-37-21",
+    "caption": ""
+  },
+  {
+    "id": "055",
+    "src": "/images/gallery/photo_2026-12-30_11-32-11.jpg",
+    "alt": "photo_2026-12-30_11-32-11",
+    "caption": ""
+  },
+  {
+    "id": "056",
+    "src": "/images/gallery/photo_2026-12-30_11-25-38.jpg",
+    "alt": "photo_2026-12-30_11-25-38",
+    "caption": ""
+  },
+  {
+    "id": "057",
+    "src": "/images/gallery/photo_2026-12-30_11-23-20.jpg",
+    "alt": "photo_2026-12-30_11-23-20",
+    "caption": ""
+  },
+  {
+    "id": "058",
+    "src": "/images/gallery/photo_2026-12-30_11-35-44.jpg",
+    "alt": "photo_2026-12-30_11-35-44",
+    "caption": ""
+  },
+  {
+    "id": "059",
+    "src": "/images/gallery/photo_2026-12-30_11-25-59.jpg",
+    "alt": "photo_2026-12-30_11-25-59",
+    "caption": ""
+  },
+  {
+    "id": "060",
+    "src": "/images/gallery/photo_2026-12-30_11-33-24.jpg",
+    "alt": "photo_2026-12-30_11-33-24",
+    "caption": ""
+  },
+  {
+    "id": "061",
+    "src": "/images/gallery/photo_2026-12-30_11-39-49.jpg",
+    "alt": "photo_2026-12-30_11-39-49",
+    "caption": ""
+  },
+  {
+    "id": "062",
+    "src": "/images/gallery/photo_2026-12-30_11-25-47.jpg",
+    "alt": "photo_2026-12-30_11-25-47",
+    "caption": ""
+  },
+  {
+    "id": "063",
+    "src": "/images/gallery/photo_2026-12-30_11-26-34.jpg",
+    "alt": "photo_2026-12-30_11-26-34",
+    "caption": ""
+  },
+  {
+    "id": "064",
+    "src": "/images/gallery/photo_2026-12-30_11-27-47.jpg",
+    "alt": "photo_2026-12-30_11-27-47",
+    "caption": ""
+  },
+  {
+    "id": "065",
+    "src": "/images/gallery/photo_2026-12-30_11-39-31.jpg",
+    "alt": "photo_2026-12-30_11-39-31",
+    "caption": ""
+  },
+  {
+    "id": "066",
+    "src": "/images/gallery/photo_2026-12-30_11-33-57.jpg",
+    "alt": "photo_2026-12-30_11-33-57",
+    "caption": ""
+  },
+  {
+    "id": "067",
+    "src": "/images/gallery/event-3.jpg",
+    "alt": "event-3",
+    "caption": ""
+  },
+  {
+    "id": "068",
+    "src": "/images/gallery/photo_2026-12-30_11-29-22.jpg",
+    "alt": "photo_2026-12-30_11-29-22",
+    "caption": ""
+  },
+  {
+    "id": "069",
+    "src": "/images/gallery/photo_2026-12-30_11-26-48.jpg",
+    "alt": "photo_2026-12-30_11-26-48",
+    "caption": ""
+  },
+  {
+    "id": "070",
+    "src": "/images/gallery/photo_2026-12-30_11-33-46.jpg",
+    "alt": "photo_2026-12-30_11-33-46",
+    "caption": ""
+  },
+  {
+    "id": "071",
+    "src": "/images/gallery/photo_2026-12-30_11-35-47.jpg",
+    "alt": "photo_2026-12-30_11-35-47",
+    "caption": ""
+  },
+  {
+    "id": "072",
+    "src": "/images/gallery/photo_2026-12-30_11-34-06.jpg",
+    "alt": "photo_2026-12-30_11-34-06",
+    "caption": ""
+  },
+  {
+    "id": "073",
+    "src": "/images/gallery/photo_2026-12-30_11-39-43.jpg",
+    "alt": "photo_2026-12-30_11-39-43",
+    "caption": ""
+  },
+  {
+    "id": "074",
+    "src": "/images/gallery/event-2.jpg",
+    "alt": "event-2",
+    "caption": ""
+  },
+  {
+    "id": "075",
+    "src": "/images/gallery/photo_2026-12-27_09-02-48.jpg",
+    "alt": "photo_2026-12-27_09-02-48",
+    "caption": ""
+  }
+]

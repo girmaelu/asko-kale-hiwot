@@ -60,3 +60,16 @@
     html { scroll-behavior: auto; }
   }
 }
+/* Dark mode support */
+html.dark body {
+  background-color: #0a1628;
+  color: #e2e8f0;
+}
+html.dark .bg-white { background-color: #1a2740 !important; }
+html.dark .bg-church-light { background-color: #1a2740 !important; }
+html.dark .text-slate-600,
+html.dark .text-slate-700 { color: #cbd5e1 !important; }
+html.dark .text-slate-900 { color: #f1f5f9 !important; }
+html.dark .text-church-primary { color: #93c5fd !important; }
+html.dark .border-slate-100,
+html.dark .border-slate-200 { border-color: #2a3a54 !important; }
